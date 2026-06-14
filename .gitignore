@@ -1,0 +1,15 @@
+# OS / editor junk
+Thumbs.db
+.DS_Store
+*.swp
+
+# one-off Drive pull helper (contains Drive file IDs; not needed to run the site)
+tools/_pull.ps1
+
+# raw source originals — deployed copies live in assets/
+Profile Pic Linked.jpeg
+Banner Linked.jpeg
+
+# intermediate gallery build artifacts
+assets/gallery/_*/
+assets/gallery/_*.jpg
